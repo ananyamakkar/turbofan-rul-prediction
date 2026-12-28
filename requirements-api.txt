@@ -1,0 +1,5 @@
+fastapi==0.169.1
+numpy==2.5.3
+pandas==3.0.6
+torch==2.14.1
+uvicorn==0.58.0
