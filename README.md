@@ -1,5 +1,7 @@
 # Turbofan Engine RUL Prediction
 
+**Live demo:** https://turbofan-rul-prediction-project.streamlit.app/
+
 Remaining Useful Life (RUL) estimation for turbofan engines from multivariate sensor time series, served through a REST API and a dashboard.
 
 ## Problem
@@ -61,7 +63,7 @@ docker run --rm -p 8000:8000 turbofan-api
 
 Interactive docs are at http://127.0.0.1:8000/docs.
 
-The dashboard and example client need the C-MAPSS text files in `data/raw/`:
+The dashboard runs on the bundled test file in `demo/`. The example client needs the C-MAPSS files in `data/raw/`:
 
 ```bash
 pip install -r requirements.txt
