@@ -11,7 +11,7 @@ st.title("Turbofan Engine Health")
 
 @st.cache_data
 def load_data():
-    return load_split("data/raw/test_FD001.txt")
+    return load_split("demo/test_FD001.txt")
 
 
 test = load_data()
