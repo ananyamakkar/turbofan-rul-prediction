@@ -1,0 +1,11 @@
+{
+  "raw_plus_rolling": {
+    "val_rmse": 13.0,
+    "test_rmse": 14.6
+  },
+  "raw_only": {
+    "val_rmse": 13.6,
+    "test_rmse": 14.7
+  },
+  "note": "LSTM on FD001, mean of 5 seeds"
+}
