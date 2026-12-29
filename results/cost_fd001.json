@@ -1,0 +1,10 @@
+{
+  "failure_cost": 10,
+  "planned_cost": 1,
+  "waste_per_cycle": 0.01,
+  "fixed_schedule_cost": 1.6304999999999996,
+  "model_best_threshold": 4,
+  "model_best_cost": 1.0325000000000002,
+  "model_safe_threshold": 15,
+  "model_safe_cost": 1.155
+}
